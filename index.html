@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d24">
+  <meta name="description"
+    content="Welcome 2027 with Marvex Software Solutions — memories, resolutions and New Year wishes.">
+  <title>New Year Celebration 2027 | Marvex</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/countdown.js" defer></script>
+  <script src="js/fireworks.js" defer></script>
+  <script src="js/resolutions.js" defer></script>
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+  <canvas id="fireworks" aria-hidden="true"></canvas>
+  <div class="ambient-stars" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Marvex home"><span class="brand-mark">M</span><span>MARVEX<small>SOFTWARE
+          SOLUTIONS</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><i
+        class="fa-solid fa-bars"></i></button>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#memories">Memories</a><a href="#countdown">Countdown</a><a
+        href="#gallery">Gallery</a><a href="#resolutions">Resolutions</a><a href="#wishes">Wishes</a>
+      <a class="nav-cta" href="#countdown">Celebrate <i class="fa-solid fa-arrow-right"></i></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> A NEW BEGINNING · 2027 <span></span></p>
+        <h1>Make room for<br><em>new beginnings.</em></h1>
+        <p class="hero-lead">A fresh chapter. Brighter dreams. Beautiful moments waiting to happen. Let’s welcome 2027
+          together.</p>
+        <div class="hero-actions"><a class="btn btn-gold" href="#countdown">Explore the celebration <i
+              class="fa-solid fa-arrow-down"></i></a><a class="text-link" href="#memories">Look back at 2026 <i
+              class="fa-solid fa-arrow-right"></i></a></div>
+        <div class="hero-note"><i class="fa-solid fa-sparkles"></i> Dream big. Begin boldly. Shine brighter.</div>
+      </div>
+      <div class="hero-year" aria-label="2027"><span class="year-glow">2027</span><span class="year-caption">HAPPY NEW
+          YEAR</span><span class="year-line"></span><span class="year-small">A year of possibility</span></div>
+      <div class="scroll-cue"><span></span> SCROLL TO DISCOVER</div>
+    </section>
+
+    <section class="countdown-section section-wrap" id="countdown">
+      <div class="section-heading centered">
+        <p class="eyebrow">THE MOMENT IS ALMOST HERE</p>
+        <h2>Countdown to <em>2027</em></h2>
+        <p>Every second brings a new possibility.</p>
+      </div>
+      <div class="countdown-card">
+        <div class="countdown-top"><span><i class="fa-regular fa-clock"></i> THE NEW YEAR BEGINS IN</span><span
+            class="live-dot">LIVE</span></div>
+        <div class="time-grid" aria-live="polite">
+          <div class="time-box"><strong id="days">00</strong><span>Days</span></div><b class="time-colon">:</b>
+          <div class="time-box"><strong id="hours">00</strong><span>Hours</span></div><b class="time-colon">:</b>
+          <div class="time-box"><strong id="minutes">00</strong><span>Minutes</span></div><b class="time-colon">:</b>
+          <div class="time-box"><strong id="seconds">00</strong><span>Seconds</span></div>
+        </div>
+        <p class="countdown-message" id="countdownMessage">Counting down to a year filled with hope, joy and fresh
+          starts.</p>
+        <div class="year-transition" aria-hidden="true"><span>2026</span><i
+            class="fa-solid fa-arrow-right"></i><strong>2027</strong></div>
+      </div>
+    </section>
+
+    <section class="memories-section section-wrap" id="memories">
+      <div class="section-heading">
+        <p class="eyebrow">A MOMENT TO REMEMBER</p>
+        <h2>Goodbye 2026, <em>thank you.</em></h2>
+        <p>For the lessons, the laughter, the people and the little moments that made the year special.</p>
+      </div>
+      <div class="memory-grid">
+        <article class="memory-card memory-one">
+          <div class="memory-icon"><i class="fa-solid fa-trophy"></i></div>
+          <div><span>01 / GROWTH</span>
+            <h3>Achievements</h3>
+            <p>Every milestone started with one brave step.</p>
+          </div>
+        </article>
+        <article class="memory-card memory-two">
+          <div class="memory-icon"><i class="fa-solid fa-people-group"></i></div>
+          <div><span>02 / CONNECTION</span>
+            <h3>Friendship</h3>
+            <p>Good people made the journey brighter.</p>
+          </div>
+        </article>
+        <article class="memory-card memory-three">
+          <div class="memory-icon"><i class="fa-solid fa-book-open"></i></div>
+          <div><span>03 / DISCOVERY</span>
+            <h3>Learning</h3>
+            <p>New skills, new ideas and lessons to keep.</p>
+          </div>
+        </article>
+        <article class="memory-card memory-four">
+          <div class="memory-icon"><i class="fa-solid fa-earth-asia"></i></div>
+          <div><span>04 / ADVENTURE</span>
+            <h3>New horizons</h3>
+            <p>Beautiful places and moments worth keeping.</p>
+          </div>
+        </article>
+      </div>
+      <p class="thank-you"><i class="fa-solid fa-star"></i> Here’s to carrying the best of 2026 into everything we do
+        next.</p>
+    </section>
+
+    <section class="gallery-section section-wrap" id="gallery">
+      <div class="section-heading centered">
+        <p class="eyebrow">LET THE NIGHT SPARKLE</p>
+        <h2>Celebration <em>Gallery</em></h2>
+        <p>A little inspiration for a spectacular start.</p>
+      </div>
+      <div class="gallery-grid">
+        <button class="gallery-item gallery-a" data-caption="A sky full of golden wishes"><span>01</span><b>Golden
+            wishes</b><i class="fa-solid fa-expand"></i></button>
+        <button class="gallery-item gallery-b" data-caption="A city glowing with possibility"><span>02</span><b>City
+            lights</b><i class="fa-solid fa-expand"></i></button>
+        <button class="gallery-item gallery-c"
+          data-caption="Brilliant colours, brighter beginnings"><span>03</span><b>Bright beginnings</b><i
+            class="fa-solid fa-expand"></i></button>
+        <button class="gallery-item gallery-d" data-caption="Cheers to everything ahead"><span>04</span><b>Cheers to
+            2027</b><i class="fa-solid fa-expand"></i></button>
+      </div>
+    </section>
+
+    <section class="resolution-section section-wrap" id="resolutions">
+      <div class="section-heading">
+        <p class="eyebrow">A PROMISE TO YOURSELF</p>
+        <h2>Make 2027 <em>count.</em></h2>
+        <p>Write down the goals you want to grow into. Your list stays saved on this device.</p>
+      </div>
+      <div class="resolution-panel">
+        <form id="resolutionForm" class="resolution-form">
+          <label for="resolutionInput">My goal for 2027</label>
+          <div class="input-row"><input id="resolutionInput" type="text" maxlength="100"
+              placeholder="e.g. Learn a new skill..." autocomplete="off"><button class="btn btn-gold" type="submit"><i
+                class="fa-solid fa-plus"></i> Add goal</button></div>
+          <p class="form-hint" id="resolutionFeedback" aria-live="polite">One small step can lead to something
+            wonderful.</p>
+        </form>
+        <div class="resolution-list" id="resolutionList" aria-live="polite">
+          <p class="empty-state">Your 2027 goals will appear here. Add your first one above ✨</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wishes-section section-wrap" id="wishes">
+      <div class="wish-decoration"><i class="fa-solid fa-gift"></i><span></span></div>
+      <div class="wish-content">
+        <p class="eyebrow">SPREAD A LITTLE JOY</p>
+        <h2>A wish for <em>your 2027.</em></h2>
+        <p class="wish-text" id="wishText">May 2027 bring you good health, happiness, courage and countless reasons to
+          smile.</p>
+        <div class="wish-actions"><button class="btn btn-gold" id="newWish"><i
+              class="fa-solid fa-wand-magic-sparkles"></i> Generate another</button><button class="btn btn-outline"
+            id="copyWish"><i class="fa-regular fa-copy"></i> Copy</button><button class="btn btn-outline"
+            id="shareWish"><i class="fa-solid fa-share-nodes"></i> Share</button></div>
+        <p class="wish-feedback" id="wishFeedback" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#home"><span class="brand-mark">M</span><span>MARVEX<small>SOFTWARE
+          SOLUTIONS</small></span></a>
+    <p>Here’s to new dreams and greater possibilities.</p>
+    <div class="social-links" aria-label="Social links"><a href="https://www.facebook.com/" target="_blank"
+        rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a
+        href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><i
+          class="fa-brands fa-linkedin-in"></i></a><a href="https://www.instagram.com/" target="_blank" rel="noopener"
+        aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a></div>
+    <small>© <span id="copyrightYear">2027</span> Marvex Software Solutions. All rights reserved.</small>
+    <small class="credit">Designed with love by our Intern Team <i class="fa-solid fa-heart"></i></small>
+  </footer>
+  <button class="back-top" id="backTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Gallery image preview" hidden><button
+      id="closeLightbox" aria-label="Close preview"><i class="fa-solid fa-xmark"></i></button>
+    <div class="lightbox-art" id="lightboxArt"></div>
+    <p id="lightboxCaption"></p>
+  </div>
+</body>
+
+</html>
